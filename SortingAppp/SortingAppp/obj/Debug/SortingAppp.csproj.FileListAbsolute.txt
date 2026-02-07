@@ -1,0 +1,15 @@
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\bin\Debug\SortingAppp.exe.config
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\bin\Debug\SortingAppp.exe
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\bin\Debug\SortingAppp.pdb
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\SortingAppp.csproj.AssemblyReference.cache
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\MainWindow.g.cs
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\App.g.cs
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\SortingAppp_MarkupCompile.cache
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\SortingAppp_MarkupCompile.lref
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\MainWindow.baml
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\SortingAppp.g.resources
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\SortingAppp.Properties.Resources.resources
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\SortingAppp.csproj.GenerateResource.cache
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\SortingAppp.csproj.CoreCompileInputs.cache
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\SortingAppp.exe
+C:\Users\Liza\Downloads\AuthSolution_WPF\SortingAppp\SortingAppp\obj\Debug\SortingAppp.pdb

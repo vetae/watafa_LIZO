@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53FAE255-815B-425B-A6D8-FB78857B639C}|SortingAppp\\SortingAppp.csproj|C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\sortingappp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FAE255-815B-425B-A6D8-FB78857B639C}|SortingAppp\\SortingAppp.csproj|solutionrelative:sortingappp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FAE255-815B-425B-A6D8-FB78857B639C}|SortingAppp\\SortingAppp.csproj|C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\sortingappp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{53FAE255-815B-425B-A6D8-FB78857B639C}|SortingAppp\\SortingAppp.csproj|solutionrelative:sortingappp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FAE255-815B-425B-A6D8-FB78857B639C}|SortingAppp\\SortingAppp.csproj|C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\sortingappp\\quicksort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FAE255-815B-425B-A6D8-FB78857B639C}|SortingAppp\\SortingAppp.csproj|solutionrelative:sortingappp\\quicksort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FAE255-815B-425B-A6D8-FB78857B639C}|SortingAppp\\SortingAppp.csproj|C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\sortingappp\\bubblesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FAE255-815B-425B-A6D8-FB78857B639C}|SortingAppp\\SortingAppp.csproj|solutionrelative:sortingappp\\bubblesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FAE255-815B-425B-A6D8-FB78857B639C}|SortingAppp\\SortingAppp.csproj|C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\sortingappp\\insertionsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FAE255-815B-425B-A6D8-FB78857B639C}|SortingAppp\\SortingAppp.csproj|solutionrelative:sortingappp\\insertionsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2E90A00-C3A6-42AD-A81B-137A02117D3D}|UnitTestProject1\\UnitTestProject1.csproj|c:\\users\\liza\\downloads\\authsolution_wpf\\sortingappp\\unittestproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2E90A00-C3A6-42AD-A81B-137A02117D3D}|UnitTestProject1\\UnitTestProject1.csproj|solutionrelative:unittestproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UnitTestProject1\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\UnitTestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "UnitTestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:22:34.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InsertionSort.cs",
+              "DocumentMoniker": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\SortingAppp\\InsertionSort.cs",
+              "RelativeDocumentMoniker": "SortingAppp\\InsertionSort.cs",
+              "ToolTip": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\SortingAppp\\InsertionSort.cs",
+              "RelativeToolTip": "SortingAppp\\InsertionSort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:20:53.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BubbleSort.cs",
+              "DocumentMoniker": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\SortingAppp\\BubbleSort.cs",
+              "RelativeDocumentMoniker": "SortingAppp\\BubbleSort.cs",
+              "ToolTip": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\SortingAppp\\BubbleSort.cs",
+              "RelativeToolTip": "SortingAppp\\BubbleSort.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:20:29.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuickSort.cs",
+              "DocumentMoniker": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\SortingAppp\\QuickSort.cs",
+              "RelativeDocumentMoniker": "SortingAppp\\QuickSort.cs",
+              "ToolTip": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\SortingAppp\\QuickSort.cs",
+              "RelativeToolTip": "SortingAppp\\QuickSort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:20:06.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\SortingAppp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "SortingAppp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\SortingAppp\\MainWindow.xaml",
+              "RelativeToolTip": "SortingAppp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T14:19:43.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\SortingAppp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SortingAppp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Liza\\Downloads\\AuthSolution_WPF\\SortingAppp\\SortingAppp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "SortingAppp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:19:42.396Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

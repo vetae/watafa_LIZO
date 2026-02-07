@@ -1,0 +1,30 @@
+﻿<Window x:Class="SortingAppp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SortingAppp"
+        mc:Ignorable="d"
+               Title="Сортировки" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Введите числа через запятую:" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox x:Name="inputBox" Grid.Row="1" Height="30" Text="5,2,9,1,5,6" Margin="0,0,0,10"/>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Быстрая" Click="QuickSort_Click" Width="100" Height="30" Margin="5" Background="#4CAF50" Foreground="White"/>
+            <Button Content="Пузырьковая" Click="BubbleSort_Click" Width="100" Height="30" Margin="5" Background="#2196F3" Foreground="White"/>
+            <Button Content="Вставками" Click="InsertionSort_Click" Width="100" Height="30" Margin="5" Background="#FF9800" Foreground="White"/>
+        </StackPanel>
+
+        <TextBlock Text="Результат:" Grid.Row="3" FontWeight="Bold" Margin="0,10,0,5"/>
+        <TextBox x:Name="resultBox" Grid.Row="4" Height="100" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"/>
+    </Grid>
+</Window>
